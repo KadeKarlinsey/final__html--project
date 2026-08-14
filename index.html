@@ -2,9 +2,13 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Final Project</title>
     <link rel="stylesheet" href="style.css" />
-    <script src="https://kit.fontawesome.com/8523732165.js" crossorigin="anonymous"></script>
+    <script
+      src="https://kit.fontawesome.com/8523732165.js"
+      crossorigin="anonymous"
+    ></script>
   </head>
   <body>
     <header class="navbar">
@@ -12,7 +16,19 @@
         <span class="logo-box">T</span>
         <span class="logo-text">Treact</span>
       </div>
-      <nav class="nav-links">
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
         <a href="#">About</a>
         <a href="#">Blog</a>
         <a href="#">Pricing</a>
@@ -136,28 +152,30 @@
       </section>
 
       <!-- Pros Section -->
-<section class="pros-section">
-  <div class="pros-left">
-    <div class="tagline">Our Expertise</div>
-    <h2>Designed & Developed <br />by <span class="text__purple">Professionals.</span></h2>
-    <p>
-      Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
-      eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
-      ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
-      aliquip ex ea commodo consequat.
-    </p>
-    <button class="pros-learn-more">Learn More</button>
-  </div>
+      <section class="pros-section">
+        <div class="pros-left">
+          <div class="tagline">Our Expertise</div>
+          <h2>
+            Designed & Developed <br />by
+            <span class="text__purple">Professionals.</span>
+          </h2>
+          <p>
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+            ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+            aliquip ex ea commodo consequat.
+          </p>
+          <button class="pros-learn-more">Learn More</button>
+        </div>
 
-  <div class="pros-right">
-    <img
-      src="./assets/hero-screenshot-1.40a097b525c2f8c9808e.png"
-      alt="Illustration of team of professionals"
-      class="pro__img"
-    />
-  </div>
-</section>
-
+        <div class="pros-right">
+          <img
+            src="./assets/hero-screenshot-1.40a097b525c2f8c9808e.png"
+            alt="Illustration of team of professionals"
+            class="pro__img"
+          />
+        </div>
+      </section>
 
       <!-- Service Section -->
       <section class="service-section">
@@ -177,20 +195,24 @@
               <p>Create an account with us using Google or Facebook</p>
             </div>
             <div class="stat-item">
-              
               <h3>Download</h3>
-              <p>Browse and Download the template that you like from the marketplace</p>
+              <p>
+                Browse and Download the template that you like from the
+                marketplace
+              </p>
             </div>
             <div class="stat-item">
               <h3>Run</h3>
-              <p>Follow the instructions to setup and customize the template to your needs</p>
+              <p>
+                Follow the instructions to setup and customize the template to
+                your needs
+              </p>
             </div>
-            
           </div>
         </div>
       </section>
 
-            <!-- Pricing Section -->
+      <!-- Pricing Section -->
       <section class="pricing-section">
         <div class="pricing-container">
           <div class="tagline">Pricing</div>
@@ -252,9 +274,82 @@
         </div>
       </section>
 
-    </main>
+      <!-- Testimonials Section -->
+      <section class="testimonials-section">
+        <div class="testimonials-left">
+          <img
+            src="./assets/love-illustration.c759090fa833369ad6ffb6eb19cacb3e.svg"
+            alt="Illustration of two people connected by a heart"
+            class="testimonial__img"
+          />
+        </div>
 
-        </main>
+        <div class="testimonials-right">
+          <div class="tagline">Testimonials</div>
+          <h2>Our Clients <span class="text__purple">Love Us.</span></h2>
+          <p class="testimonials-description">
+            Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+            eiusmod tempor incididunt ut labore et dolore magna aliqua enim ad
+            minim veniam.
+          </p>
+
+          <div class="stars">
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+
+          <h3 class="testimonial-title">Amazing User Experience</h3>
+          <p class="testimonial-quote">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse
+            cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+            cupidatat non proident, sunt in culpa qui officia. Lorem ipsum dolor
+            sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+            incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+            veniam, quis nostrud exercitation ullamco.
+          </p>
+
+          <div class="testimonial-footer">
+            <div class="testimonial-person">
+              <img
+                src="./assets/photo-1494790108377-be9c29b29330.avif"
+                alt="Charlotte Hale"
+                class="testimonial-avatar"
+              />
+              <div class="testimonial-person-info">
+                <h4>Charlotte Hale</h4>
+                <p>CEO, Delos Inc.</p>
+              </div>
+            </div>
+
+            <div class="testimonial-arrows">
+              <button class="arrow-btn">
+                <i class="fas fa-arrow-left"></i>
+              </button>
+              <button class="arrow-btn">
+                <i class="fas fa-arrow-right"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA Section -->
+      <section class="cta-section">
+        <div class="cta-content">
+          <h2>
+            Developers all over the world are <br class="cta-break" />happily
+            using Treact.
+          </h2>
+          <div class="cta-buttons">
+            <a href="#" class="cta-btn-primary">Get Started</a>
+            <a href="#" class="cta-btn-secondary">Contact Us</a>
+          </div>
+        </div>
+      </section>
+    </main>
 
     <footer class="footer">
       <div class="footer-columns">
@@ -316,5 +411,32 @@
         </div>
       </div>
     </footer>
+
+    <script>
+      const menuToggle = document.querySelector(".menu-toggle");
+      const navLinks = document.querySelector(".nav-links");
+
+      function setMenuState(isOpen) {
+        navLinks.classList.toggle("open", isOpen);
+        menuToggle.setAttribute("aria-expanded", String(isOpen));
+        menuToggle.classList.toggle("active", isOpen);
+        document.body.style.overflow = isOpen ? "hidden" : "";
+      }
+
+      if (menuToggle && navLinks) {
+        menuToggle.addEventListener("click", () => {
+          const isOpen = !navLinks.classList.contains("open");
+          setMenuState(isOpen);
+        });
+
+        navLinks.querySelectorAll("a").forEach((link) => {
+          link.addEventListener("click", () => {
+            if (window.innerWidth <= 900) {
+              setMenuState(false);
+            }
+          });
+        });
+      }
+    </script>
   </body>
 </html>
